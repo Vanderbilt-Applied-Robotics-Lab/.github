@@ -35,3 +35,4 @@ Solutions will be posted after due date
 * [08_jointspace_control](https://github.com/Vanderbilt-Applied-Robotics-Lab/08_jointspace_control)
 * [09_telemanipulation](https://github.com/Vanderbilt-Applied-Robotics-Lab/09_telemanipulation)
 * [10_Arun_registration](https://github.com/Vanderbilt-Applied-Robotics-Lab/10_Arun_registration)
+* [11_path_planning](https://github.com/Vanderbilt-Applied-Robotics-Lab/11_path_planning)
