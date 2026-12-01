@@ -37,3 +37,4 @@ Solutions will be posted after due date
 * [09_telemanipulation](https://github.com/Vanderbilt-Applied-Robotics-Lab/09_telemanipulation)
 * [10_Arun_registration](https://github.com/Vanderbilt-Applied-Robotics-Lab/10_Arun_registration)
 * [11_path_planning](https://github.com/Vanderbilt-Applied-Robotics-Lab/11_path_planning)
+* [14_eye_to_hand_calibration](https://github.com/Vanderbilt-Applied-Robotics-Lab/14_eye_to_hand_calibration)
