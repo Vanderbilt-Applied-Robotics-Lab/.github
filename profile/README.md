@@ -22,6 +22,7 @@ The nexus for robotics education at Vanderbilt University
 11. [path_planning_example](https://github.com/Vanderbilt-Applied-Robotics-Lab/path_planning_example)
 12. [mesh_obstacle_example](https://github.com/Vanderbilt-Applied-Robotics-Lab/mesh_obstacle_example)
 13. [eye_to_hand_calibration_example](https://github.com/Vanderbilt-Applied-Robotics-Lab/eye_to_hand_calibration_example)
+14. [object_detection_example](https://github.com/Vanderbilt-Applied-Robotics-Lab/object_detection_example)
 
 
 ## Take-Home Assignment Solutions
