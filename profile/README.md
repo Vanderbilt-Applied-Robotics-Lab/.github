@@ -41,3 +41,4 @@ Solutions will be posted after due date
 * [11_path_planning](https://github.com/Vanderbilt-Applied-Robotics-Lab/11_path_planning)
 * [13_camera_calibration](https://github.com/Vanderbilt-Applied-Robotics-Lab/13_camera_calibration)
 * [14_eye_to_hand_calibration](https://github.com/Vanderbilt-Applied-Robotics-Lab/14_eye_to_hand_calibration)
+* [15_object_detection](https://github.com/Vanderbilt-Applied-Robotics-Lab/15_object_detection)
